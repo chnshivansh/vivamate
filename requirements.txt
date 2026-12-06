@@ -1,0 +1,7 @@
+streamlit 
+pymupdf
+google-genai
+pydantic
+rapidfuzz 
+openai
+fpdf2

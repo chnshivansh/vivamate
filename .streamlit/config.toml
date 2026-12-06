@@ -1,0 +1,21 @@
+[server]
+maxUploadSize = 15
+
+[theme]
+baseRadius = "0.375rem"
+buttonRadius = "0.375rem"
+showSidebarBorder = true
+
+[theme.light]
+primaryColor = "#B43E2B"
+backgroundColor = "#FAF8F5"
+secondaryBackgroundColor = "#F2EFE9"
+textColor = "#18181B"
+borderColor = "#E2DDD5"
+
+[theme.dark]
+primaryColor = "#E06D53"
+backgroundColor = "#121316"
+secondaryBackgroundColor = "#1B1D23"
+textColor = "#F3F0E8"
+borderColor = "#2C303A"
